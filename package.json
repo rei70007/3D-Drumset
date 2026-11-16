@@ -1,0 +1,24 @@
+{
+  "name": "schlagzeug-konfigurator",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "preview": "vite preview",
+    "blender": "blender -b -P blender/schlagzeug_basis.py -- static/schlagzeug.glb blender/schlagzeug.blend"
+  },
+  "devDependencies": {
+    "@sveltejs/adapter-static": "^3.0.11",
+    "@sveltejs/kit": "^2.70.4",
+    "@sveltejs/vite-plugin-svelte": "^7.3.1",
+    "svelte": "^5.57.3",
+    "vite": "^8.3.8"
+  },
+  "dependencies": {
+    "@threlte/core": "^8.7.0",
+    "@threlte/extras": "^9.23.1",
+    "three": "^0.187.0"
+  }
+}
