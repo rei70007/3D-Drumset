@@ -13,7 +13,9 @@
     "@sveltejs/adapter-static": "^3.0.11",
     "@sveltejs/kit": "^2.70.4",
     "@sveltejs/vite-plugin-svelte": "^7.3.1",
+    "@tailwindcss/vite": "^4.3.5",
     "svelte": "^5.57.3",
+    "tailwindcss": "^4.3.5",
     "vite": "^8.3.8"
   },
   "dependencies": {
