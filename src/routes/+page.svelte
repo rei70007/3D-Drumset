@@ -20,7 +20,7 @@
 	</section>
 
 	<section>
-		<Konfigurator modelUrl="{base}/schlagzeug.glb" bind:config />
+		<Konfigurator modelUrl="{base}/schlagzeug1.glb" bind:config />
 	</section>
 </main>
 
